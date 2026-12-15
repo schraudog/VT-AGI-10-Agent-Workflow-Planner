@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Generated workflow logs and reports
+runs/
+*.log
+
+# Local vector databases
+.chroma/
+chroma_db/
+faiss_index/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Project submission archives
+*.zip

@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+    <title>Accelerator | Pitch plan</title><style>
+    body{max-width:900px;margin:auto;padding:5%;background:#f4f6f3;color:#163345;font:17px/1.5 system-ui}
+    main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:14px}
+    article,details{background:white;padding:20px;border-radius:10px}b,summary{color:#00685f}
+    details{margin:8px 0;border-left:4px solid #eda346}summary{cursor:pointer}
+    pre{white-space:pre-wrap}body{overflow-wrap:anywhere}article{break-inside:avoid}</style><b>ACCELERATOR / Azure / gpt-6.2-sol</b><h1>manufacturing</h1><p>Draft 1 · Evidence check approved. Validate hypotheses and funding leads before use.</p><main><article><b>01 / Opening</b><p>When a machine stops, the alarm tells you what tripped. The operator note can tell you what happened. Put both in front of the supervisor.</p></article><article><b>02 / Problem</b><p>Plant supervisors reconcile alarm histories with manual stop logs before they can classify an unplanned stop.</p></article><article><b>03 / Why now</b><p>Hypothesis: On lines with timestamped alarm feeds, matching alarms to operator notes can shorten stop triage.</p></article><article><b>04 / Solution</b><p>Build a stop timeline that pairs machine alarms with operator notes. Let the supervisor confirm the cause and flag uncertain matches.</p></article><article><b>05 / Market</b><p>Start with plant supervisors on automated lines that export alarm histories but still record stop causes by hand.</p></article><article><b>06 / Competition</b><p>Compare against paper logs, spreadsheets, and existing downtime modules. Test whether one timeline saves supervisors a lookup.</p></article><article><b>07 / Business model</b><p>Hypothesis: Plants will pay a site subscription after a fixed-fee pilot demonstrates faster stop classification.</p></article><article><b>08 / Go to market</b><p>Recruit a supervisor with one line, an exportable alarm history, and manual stop logs. Review the pilot results together before proposing a rollout.</p></article><article><b>09 / Team</b><p>Assign a shift lead to define cause codes, a controls engineer to verify alarm timestamps, and a pilot lead to track classification times.</p></article><article><b>10 / Funding</b><p>Investigate state manufacturing innovation grants and verify eligibility. Ask the local MEP center about pilot cost-sharing. Budget for log integration and measurement.</p></article><article><b>11 / Ask</b><p>Nominate one line and a shift lead. Provide read-only alarm exports and stop logs for a baseline and a linked-log trial.</p></article><article><b>12 / Pilot evidence</b><p>Compare median minutes from stop to cause classification. Use the same line and cause codes before and after linking logs. Hypothesis: the median falls.</p></article></main><h2>Agent handoffs</h2><p>Azure tokens • input 1583 / output 574 / total 2157</p><details><summary>Research · Selected a market note by vector similarity or used the general fallback.</summary><pre>{
+  &quot;memory&quot;: {
+    &quot;tags&quot;: &quot;manufacturing industrial factory automation&quot;,
+    &quot;buyer&quot;: &quot;Plant supervisors&quot;,
+    &quot;pain&quot;: &quot;tracking unplanned stops&quot;,
+    &quot;trend&quot;: &quot;machine event feeds could speed up root cause triage&quot;,
+    &quot;metric&quot;: &quot;minutes to classify a stop&quot;,
+    &quot;program&quot;: &quot;state manufacturing innovation grant&quot;,
+    &quot;fit&quot;: &quot;a plant pilot can document productivity changes&quot;,
+    &quot;similarity&quot;: 0.527
+  },
+  &quot;research&quot;: {
+    &quot;buyer&quot;: &quot;Plant supervisors&quot;,
+    &quot;pain&quot;: &quot;Manual stop logs delay cause classification.&quot;,
+    &quot;trend&quot;: &quot;Hypothesis: Link machine alarms to operator notes for faster triage.&quot;,
+    &quot;metric&quot;: &quot;Compare median minutes from stop to cause classification.&quot;
+  }
+}</pre></details><details><summary>Funding · Matched funding leads to the buyer and pilot objective.</summary><pre>{
+  &quot;funding&quot;: {
+    &quot;lead&quot;: &quot;Investigate state manufacturing innovation grants.&quot;,
+    &quot;fit&quot;: &quot;Hypothesis: Pairing alarms with operator notes cuts triage time.&quot;,
+    &quot;alternative&quot;: &quot;Ask your local MEP center about pilot cost-sharing.&quot;,
+    &quot;use&quot;: &quot;Link logs; compare median minutes from stop to cause classification.&quot;
+  }
+}</pre></details><details><summary>Pitch · Combined market and funding inputs.</summary><pre>{
+  &quot;slides&quot;: {
+    &quot;Opening&quot;: &quot;When a machine stops, the alarm tells you what tripped. The operator note can tell you what happened. Put both in front of the supervisor.&quot;,
+    &quot;Problem&quot;: &quot;Plant supervisors reconcile alarm histories with manual stop logs before they can classify an unplanned stop.&quot;,
+    &quot;Why now&quot;: &quot;Hypothesis: On lines with timestamped alarm feeds, matching alarms to operator notes can shorten stop triage.&quot;,
+    &quot;Solution&quot;: &quot;Build a stop timeline that pairs machine alarms with operator notes. Let the supervisor confirm the cause and flag uncertain matches.&quot;,
+    &quot;Market&quot;: &quot;Start with plant supervisors on automated lines that export alarm histories but still record stop causes by hand.&quot;,
+    &quot;Competition&quot;: &quot;Compare against paper logs, spreadsheets, and existing downtime modules. Test whether one timeline saves supervisors a lookup.&quot;,
+    &quot;Business model&quot;: &quot;Hypothesis: Plants will pay a site subscription after a fixed-fee pilot demonstrates faster stop classification.&quot;,
+    &quot;Go to market&quot;: &quot;Recruit a supervisor with one line, an exportable alarm history, and manual stop logs. Review the pilot results together before proposing a rollout.&quot;,
+    &quot;Team&quot;: &quot;Assign a shift lead to define cause codes, a controls engineer to verify alarm timestamps, and a pilot lead to track classification times.&quot;,
+    &quot;Funding&quot;: &quot;Investigate state manufacturing innovation grants and verify eligibility. Ask the local MEP center about pilot cost-sharing. Budget for log integration and measurement.&quot;,
+    &quot;Ask&quot;: &quot;Nominate one line and a shift lead. Provide read-only alarm exports and stop logs for a baseline and a linked-log trial.&quot;,
+    &quot;Pilot evidence&quot;: &quot;Compare median minutes from stop to cause classification. Use the same line and cause codes before and after linking logs. Hypothesis: the median falls.&quot;
+  },
+  &quot;version&quot;: 1
+}</pre></details><details><summary>ResearchReview · The draft targets supervisors on lines with exportable alarms and manual stop logs. Faster triage and willingness to pay are labeled as hypotheses. Grant and MEP options are leads, not commitments, and tie to integration and measurement. The pilot compares median minutes from stop to confirmed cause on the same line with the same cause codes. All slides are under 220 characters.</summary><pre>{
+  &quot;assessment&quot;: &quot;The draft targets supervisors on lines with exportable alarms and manual stop logs. Faster triage and willingness to pay are labeled as hypotheses. Grant and MEP options are leads, not commitments, and tie to integration and measurement. The pilot compares median minutes from stop to confirmed cause on the same line with the same cause codes. All slides are under 220 characters.&quot;,
+  &quot;feedback&quot;: [],
+  &quot;status&quot;: &quot;approved&quot;
+}</pre></details>
